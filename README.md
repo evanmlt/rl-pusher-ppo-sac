@@ -6,7 +6,7 @@
 
 ## English
 
-Mini-project, 4th year of engineering school (MEA).
+Mini-project, December 2026 (5th year of engineering school, MEA).
 
 Comparison of two deep reinforcement learning algorithms, PPO and SAC, on the MuJoCo `Pusher-v5` task from Gymnasium: a 7-DOF arm has to push an object to a target position on a table.
 
@@ -49,7 +49,7 @@ Tools: Python, Gymnasium, MuJoCo, Stable-Baselines3.
 
 ## Français
 
-Mini-projet, 4e année d'école d'ingénieur (MEA).
+Mini-projet, décembre 2026 (5e année d'école d'ingénieur, MEA).
 
 Comparaison de deux algorithmes d'apprentissage par renforcement profond, PPO et SAC, sur la tâche MuJoCo `Pusher-v5` de Gymnasium : un bras 7 axes doit pousser un objet jusqu'à une position cible sur une table.
 
