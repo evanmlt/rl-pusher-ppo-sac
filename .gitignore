@@ -1,0 +1,4 @@
+models_200steps/
+videos_200steps/
+tensorboard_logs_200steps/
+__pycache__/
